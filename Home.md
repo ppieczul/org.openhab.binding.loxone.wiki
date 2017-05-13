@@ -1,4 +1,4 @@
-# Welcome to the org.openhab.binding.loxone wiki!
+# Welcome to the Loxone OpenHAB Binding wiki!
 Table of contents:
 * [Installation instructions](https://github.com/ppieczul/org.openhab.binding.loxone/wiki/Installation-instructions)
 * Configuration instructions
