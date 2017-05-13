@@ -4,4 +4,6 @@ Table of contents:
 * [Configuration instructions](https://github.com/ppieczul/org.openhab.binding.loxone/wiki/Configuration-instructions)
 * [Miniserver offline reasons](https://github.com/ppieczul/org.openhab.binding.loxone/wiki/Miniserver-offline-reasons)
 * Miniserver channels and items
+* Integration with Amazon Alexa
+* Advanced parameters
 * Debug instructions
