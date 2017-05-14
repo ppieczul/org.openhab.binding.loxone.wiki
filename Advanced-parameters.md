@@ -2,16 +2,16 @@
 Timeout values control various parts of Websocket connection management. They can be changed when abnormal behavior of the binding is observed, which can be attributed to timing.
 * _First connection delay_
     * Time in seconds between binding initialization with all necessary parameters and first connection attempt.
-    * Range: 0-120s, default: 1s
+    * Range: 0-120 s, default: 1 s
 * _Period between connection keep-alive messages_
     * Time in seconds between sending two consecutive keep-alive messages, in order to inform Miniserver about active connection and prevent it from disconnecting.
-    * Range: 1-600s, default: 240s (4 minutes, Miniserver default connection timeout is 5 minutes)
+    * Range: 1-600 s, default: 240 s (4 minutes, Miniserver default connection timeout is 5 minutes)
 * _Connect error delay_
     * Time in seconds between failed Websocket connect attempt and another attempt to connect. Websocket connection is established before authentication and data transfer. It can usually fail due to unreachable Miniserver.
-    * Range: 0-600s, default: 10s
+    * Range: 0-600 s, default: 10 s
 * _Authentication error delay_
     * Time in seconds between user authentication error and another connection attempt. User authentication error can be a result of a wrong name or password, or no authority granted to the user on the Miniserver. If this time is too short, Miniserver will eventually lock out user for longer period of time due to too many failed login attempts. This time should allow administrator to fix authentication issue without being locked out. Connection retry is required, because very rarely Miniserver seems to reject correct credentials, which pass on another exactly same attempt.
-    * Range: 0-3600s, default: 60s
+    * Range: 0-3600 s, default: 60 s
 * _Communication error delay_
     * Time in seconds between active connection close, as a result of communication error, and next connection attempt. This relates to all types of network communication issues, which can occur and cease to exist randomly to the binding. It is desired that the binding monitors the situation and brings things back to online as soon as Miniserver is accesible.
-    * Range: 0-3600s, default: 30s
+    * Range: 0-3600 s, default: 30 s
