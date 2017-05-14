@@ -1,7 +1,7 @@
 # Timeouts
 Timeout values control various parts of Websocket connection management. They can be tuned, when abnormal behavior of the binding is observed, which can be attributed to timing.
 
-Timeout values can be changed in advanced parameters section of the binding configuration page. 
+Timeout values can be changed in advanced parameters section of the thing's configuration page. 
 * _First connection delay_
     * Time in seconds between binding initialization with all necessary parameters and first connection attempt.
     * Range: 0-120 s, default: 1 s
