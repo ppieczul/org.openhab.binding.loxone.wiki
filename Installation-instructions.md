@@ -1,4 +1,4 @@
-* Remove any previous installations of the Loxone binding. Openhab seems to be able to cache bindings, so you really need to do is the following:
+* Remove any previous installations of the Loxone binding. Openhab seems to be able to cache bindings, so you really need to do the following:
     * Remove all `org.openhab.binding.loxone-*.jar` files from OpenHAB addons directory, on Linux this is `/usr/share/openhab2/addons`
     * Login to Karaf console as explained [here](http://docs.openhab.org/administration/console.html)
     * List bindings by entering command `bundle:list`, locate `Loxone Binding`, there may be more than one instance
