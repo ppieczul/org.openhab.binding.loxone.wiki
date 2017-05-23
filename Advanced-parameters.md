@@ -17,3 +17,10 @@ Timeout values can be changed in advanced parameters section of the thing's conf
 * _Communication error delay_
     * Time in seconds between active connection close, as a result of communication error, and next connection attempt. This relates to all types of network communication issues, which can occur and cease to exist randomly to the binding. It is desired that the binding monitors the situation and brings things back to online as soon as Miniserver is accesible.
     * Range: 0-3600 s, default: 30 s
+# Sizes
+* _Maximum binary message size (kB)_
+    * For Websocket client, a maximum size of a binary message that can be received from the Miniserver. If you get communication errors with a message indicating there are too long binary messages received, you may need to adjust this parameter.
+    * Range: 0-100 MB, default: 3 MB
+* _Maximum text message size (kB)_
+    * For Websocket client, a maximum size of a text message that can be received from the Miniserver. If you get communication errors with a message indicating there are too long text messages received, you may need to adjust this parameter.
+    * Range: 0-100 MB, default: 512 KB
