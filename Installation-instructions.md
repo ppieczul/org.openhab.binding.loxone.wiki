@@ -5,8 +5,8 @@
     * Remove all `Loxone Binding` installations: `bundle:uninstall <ID>`
     * If you fail to do it, it may happen that OpenHAB will start one of previous installations
 * Copy `org.openhab.binding.loxone-<version>.jar` to OpenHAB addons directory, on Linux this is `/usr/share/openhab2/addons`
-* Depending on the OS, you may need to change owner of the copied files. On Ubuntu OpenHAB files belong to user openhab group openhab, so in this case it is needed to run `sudo chown openhab:openhab /usr/share/openhab2/addons/<copied-jar-files>`. It really depends on a particular installation, so please check who owns openhab files and adjust accordingly.
+* Depending on the OS, you may need to change the owner of the copied files. On Ubuntu OpenHAB files belong to user openhab group openhab, so in this case it is needed to run `sudo chown openhab:openhab /usr/share/openhab2/addons/<copied-jar-files>`. It really depends on a particular installation, so please check who owns OpenHAB files and adjust accordingly.
 * Restart openhab service: `sudo service openhab2 restart`
 * See log file for missing dependencies: `cat /var/log/openhab2/openhab.log`
-* If needed, find and add missing jar libraries to OpenHAB addons directory and repeat service restart. I checked installation on Ubuntu 16.04.2 LTS with OpenHAB 2.1.0 from apt repo and the only missing library was `org.eclipse.smarthome.io.transport.upnp...jar`. This jar is attached to the release.
+* If needed, find and add missing jar libraries to the OpenHAB addons directory and repeat service restart. I checked installation on Ubuntu 16.04.2 LTS with OpenHAB 2.1.0 from apt repo and the only missing library was `org.eclipse.smarthome.io.transport.upnp...jar`. This jar is attached to the release.
 * If binding was successfully installed, you should be able to see it in OpenHAB GUI (for example in `PaperUI` go to `Configuration->Bindings`)
