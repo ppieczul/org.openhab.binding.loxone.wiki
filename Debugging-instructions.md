@@ -18,6 +18,7 @@ Thank you.
   * Reproduce your issue and consult log files `/var/log/openhab2/*`
   * Repeat the same, but with TRACE instead of DEBUG - this will produce more detailed traces, so to properly triage the problem we will sometimes need to look at both DEBUG and TRACE levels.
   * Send the portions of the log that contain information related to Loxone (or whole content of the log, if you don't mind)
+  * Don't forget to return logging level to INFO, or your log will be full of trash.
 
 ## Miniserver configuration
   * Download and send me your Miniserver configuration file: `<miniserver>/data/loxapp3.json`. I will be able to replay it locally and debug problems related to processing the configuration.
