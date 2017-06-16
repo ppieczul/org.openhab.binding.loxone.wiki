@@ -1,4 +1,3 @@
-# When something goes wrong
 When Loxone binding does not initialize, crashes or misbehaves in other ways and you need assistance, please contact [author](mailto:pieczul@gmail.com).
 
 Before you send your e-mail, please follow some hints below and attach as much as possible information to your problem description. 
