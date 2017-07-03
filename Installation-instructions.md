@@ -8,6 +8,7 @@ You should first remove any previous installations of the Loxone binding:
     * List bindings: `bundle:list`, locate all remaining instances of `Loxone Binding`
     * Remove them: `bundle:uninstall <ID>`
 ## Loxone binding installation steps
+  * Open the [latest Loxone binding release page](https://github.com/ppieczul/org.openhab.binding.loxone/releases/latest) on github
   * Copy `org.openhab.binding.loxone-<version>.jar` and `org.eclipse.smarthome.io.transport.upnp...jar` to OpenHAB addons directory, on Linux this is `/usr/share/openhab2/addons`
   * Depending on the OS, you may need to change the owner of the copied files. On Ubuntu OpenHAB files belong to user openhab group openhab, so in this case it is needed to run `sudo chown openhab:openhab /usr/share/openhab2/addons/<copied-jar-files>`. It really depends on a particular installation, so please check who owns OpenHAB files and adjust accordingly.
   * Removing of previous installations followed by copying of the new files should make the new binding loaded automatically. You should be able to see it in [Karaf console](http://docs.openhab.org/administration/console.html) by listing bundles (`bundle:list`) and in OpenHAB UI (for example in `PaperUI` go to `Configuration->Bindings`)
