@@ -21,7 +21,7 @@ Each Loxone Miniserver device is represented in openHAB as a separate [Thing](ht
 A discovered and added Miniserver needs setting up credentials to become functional. A Miniserver without completed setup will show `Uninitialized` status.
 <br><br>![Uninitialized thing](images/things.png)
 
-1. Go to `Configuration/Things` and select your Miniserver
+1. Go to `Configuration/Things`, select your Miniserver and click on edit sign
     1. Enter user name and password in the `Miniserver settings` section
     2. Check thing name and location and update them to your preference
         * Location is populated automatically only on the first run, it will not be reverted once you change it
