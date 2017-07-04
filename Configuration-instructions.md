@@ -30,7 +30,7 @@ A discovered and added Miniserver needs setting up credentials to become functio
     
 2. Push checkmark sign to confirm your changes
     1. If everything is fine, you should see your Miniserver changing status to `ONLINE`
-    2. If something went wrong, Miniserver status will be `OFFLINE` and there should be detailed reason displayed next to it. You may consult [debugging instructions](Debugging-instructions.md) for troubleshooting your problem.
+    2. If something went wrong, Miniserver status will be `OFFLINE` and there should be detailed reason displayed next to it. You may consult [[debugging instructions|Debugging-instructions]] for troubleshooting your problem.
 <br><br>![Online server](images/online.png)
 
 # Checking Loxone configuration
