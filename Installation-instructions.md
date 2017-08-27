@@ -1,3 +1,17 @@
+___
+## IMPORTANT NOTE
+
+Loxone binding has been upstreamed and now [is part](https://github.com/openhab/openhab2-addons/tree/master/addons/binding/org.openhab.binding.loxone) of the openHAB 2.2.x stream.
+
+2.2.x stream is currently the development mainstream of openHAB that is targeted at the next future release of openHAB. You can download it following the instructions for the "Snapshot Release" on [Linux Installation](http://docs.openhab.org/installation/linux.html) page.
+
+Upstreamed version is based on the [2.2.0-3 release](https://github.com/ppieczul/org.openhab.binding.loxone/releases/tag/2.2.0-3), but has one limitation comparing to the 2.2.0-3 version: 
+
+  * Lighting controllers and radio buttons do not have automatically populated scene and button selection labels to the channel options. In the UI, a drop down list of selectable values will not be available. All commands for the channels of these blocks should work fine. If selection labels are important, user has to define them manually in the sitemap. This limitation is due to the need for redesign of parts of the openHAB to support this feature in a proper way.
+
+Binding development on this site will be continued in order to provide most recent changes for testing, before they are absorbed by the openHAB distribution.
+___
+
 ## If you don't have openHAB installation or are not familiar with it
   * Please take a look at [docs.openhab.org](http://docs.openhab.org/) and read [introduction](http://docs.openhab.org/introduction.html) and [tutorials for beginners](http://docs.openhab.org/tutorials/beginner/index.html).
   * Please follow [openHAB installation instructions](http://docs.openhab.org/installation/index.html) to setup openHAB 2
