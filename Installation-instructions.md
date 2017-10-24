@@ -9,7 +9,9 @@ Upstreamed version is based on the [2.2.0-3 release](https://github.com/ppieczul
 
   * Lighting controllers and radio buttons do not have automatically populated scene and button selection labels to the channel options. In the UI, a drop down list of selectable values will not be available. All commands for the channels of these blocks should work fine. If selection labels are important, user has to define them manually in the sitemap. This limitation is due to the need for redesign of parts of the openHAB to support this feature in a proper way.
 
-Binding development on this site will be continued in order to provide most recent changes for testing, before they are absorbed by the openHAB distribution.
+It also has support for additional controls, e.g. dimmer and timed switch.
+
+Binding development on this site is stopped. No new releases will be made.
 ___
 
 ## If you don't have openHAB installation or are not familiar with it
